@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sami Gym - Transform Your Body, Build Your Strength. Modern fitness center in Addis Ababa with world-class equipment and professional Habesha trainers.">
+    <title>Sami Gym - Transform Your Body, Build Your Strength</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-dumbbell"></i>
+                    <span>SAMI GYM</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#equipment" class="nav-link">Equipment</a></li>
+                    <li><a href="#trainers" class="nav-link">Trainers</a></li>
+                    <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                    <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Transform Your Body, Build Your Strength</h1>
+            <p class="hero-subtitle">Join Addis Ababa's Premier Fitness Center</p>
+            <div class="hero-buttons">
+                <a href="#pricing" class="btn btn-primary">Join Now</a>
+                <a href="#pricing" class="btn btn-secondary">View Packages</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Stats Counter -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <i class="fas fa-users"></i>
+                    <h3 class="counter" data-target="2500">0</h3>
+                    <p>Active Members</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-user-tie"></i>
+                    <h3 class="counter" data-target="15">0</h3>
+                    <p>Expert Trainers</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-dumbbell"></i>
+                    <h3 class="counter" data-target="50">0</h3>
+                    <p>Equipment Types</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-award"></i>
+                    <h3 class="counter" data-target="8">0</h3>
+                    <p>Years Experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Sami Gym</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-placeholder"></div>
+                </div>
+                <div class="about-text">
+                    <h3>Your Journey to Fitness Starts Here</h3>
+                    <p>Sami Gym is a modern fitness center offering world-class equipment and professional Habesha trainers dedicated to your transformation. Located in the heart of Addis Ababa, we provide a premium fitness experience that combines cutting-edge facilities with personalized training approaches.</p>
+                    <p>Our focus extends beyond just physical training. We emphasize strength building, cardiovascular health, overall wellness, and complete body transformation. Whether you're a beginner taking your first steps into fitness or an experienced athlete pushing your limits, our expert team is here to guide you every step of the way.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>World-Class Equipment</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Professional Habesha Trainers</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Personalized Programs</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Modern Facilities</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipment Section -->
+    <section class="equipment" id="equipment">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Equipment</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">State-of-the-art fitness equipment for every workout need</p>
+            </div>
+            <div class="equipment-filters">
+                <button class="filter-btn active" data-filter="all">All Equipment</button>
+                <button class="filter-btn" data-filter="cardio">Cardio</button>
+                <button class="filter-btn" data-filter="strength">Strength</button>
+                <button class="filter-btn" data-filter="functional">Functional</button>
+            </div>
+            <div class="equipment-grid">
+                <div class="equipment-card" data-category="cardio">
+                    <div class="equipment-icon">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3>Treadmills</h3>
+                    <p>Premium treadmills with advanced tracking features for optimal cardio endurance training and fat burning.</p>
+                </div>
+                <div class="equipment-card" data-category="strength">
+                    <div class="equipment-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Dumbbells & Free Weights</h3>
+                    <p>Complete range of dumbbells and free weights for comprehensive strength training and muscle building.</p>
+                </div>
+                <div class="equipment-card" data-category="strength">
+                    <div class="equipment-icon">
+                        <i class="fas fa-weight-hanging"></i>
+                    </div>
+                    <h3>Bench Press Stations</h3>
+                    <p>Professional-grade bench press stations designed for serious muscle building and upper body development.</p>
+                </div>
+                <div class="equipment-card" data-category="functional">
+                    <div class="equipment-icon">
+                        <i class="fas fa-grip-lines-vertical"></i>
+                    </div>
+                    <h3>Cable Machines</h3>
+                    <p>Versatile cable machines offering full-body workout options with adjustable resistance levels.</p>
+                </div>
+                <div class="equipment-card" data-category="cardio">
+                    <div class="equipment-icon">
+                        <i class="fas fa-biking"></i>
+                    </div>
+                    <h3>Cycling Machines</h3>
+                    <p>High-performance stationary bikes perfect for fat burning and cardiovascular conditioning.</p>
+                </div>
+                <div class="equipment-card" data-category="functional">
+                    <div class="equipment-icon">
+                        <i class="fas fa-circle-notch"></i>
+                    </div>
+                    <h3>Functional Training Zone</h3>
+                    <p>Dedicated area with kettlebells, battle ropes, and equipment for functional fitness training.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section class="trainers" id="trainers">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Habesha Trainers</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Meet our professional Ethiopian coaches dedicated to your success</p>
+            </div>
+            <div class="trainers-grid">
+                <div class="trainer-card">
+                    <div class="trainer-image">
+                        <div class="image-placeholder"></div>
+                        <div class="trainer-overlay">
+                            <div class="social-links">
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Coach Dawit</h3>
+                        <span class="specialty">Strength & Bodybuilding</span>
+                        <p>Certified bodybuilding specialist with 10+ years of experience in strength training and muscle development.</p>
+                    </div>
+                </div>
+                <div class="trainer-card">
+                    <div class="trainer-image">
+                        <div class="image-placeholder"></div>
+                        <div class="trainer-overlay">
+                            <div class="social-links">
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Coach Selam</h3>
+                        <span class="specialty">Weight Loss & Cardio</span>
+                        <p>Expert in weight management and cardiovascular training, helping clients achieve sustainable fitness goals.</p>
+                    </div>
+                </div>
+                <div class="trainer-card">
+                    <div class="trainer-image">
+                        <div class="image-placeholder"></div>
+                        <div class="trainer-overlay">
+                            <div class="social-links">
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Coach Yonatan</h3>
+                        <span class="specialty">Functional Fitness & Endurance</span>
+                        <p>Specialized in functional training and endurance building for athletes and fitness enthusiasts.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Membership Packages</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Choose the perfect plan for your fitness journey</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Basic Plan</h3>
+                        <div class="price">
+                            <span class="currency">ETB</span>
+                            <span class="amount">1,500</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Gym Access</li>
+                        <li><i class="fas fa-check"></i> Cardio Zone</li>
+                        <li><i class="fas fa-check"></i> Locker Room</li>
+                        <li><i class="fas fa-times"></i> Personal Trainer</li>
+                        <li><i class="fas fa-times"></i> Nutrition Guide</li>
+                        <li><i class="fas fa-times"></i> Group Classes</li>
+                    </ul>
+                    <button class="btn btn-outline choose-plan-btn" data-plan="Basic">Choose Plan</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Standard Plan</h3>
+                        <div class="price">
+                            <span class="currency">ETB</span>
+                            <span class="amount">2,500</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Full Equipment Access</li>
+                        <li><i class="fas fa-check"></i> Cardio & Strength Zone</li>
+                        <li><i class="fas fa-check"></i> Group Training</li>
+                        <li><i class="fas fa-check"></i> Locker Room</li>
+                        <li><i class="fas fa-check"></i> Free Parking</li>
+                        <li><i class="fas fa-times"></i> Personal Trainer</li>
+                    </ul>
+                    <button class="btn btn-primary choose-plan-btn" data-plan="Standard">Choose Plan</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Premium Plan</h3>
+                        <div class="price">
+                            <span class="currency">ETB</span>
+                            <span class="amount">4,000</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> VIP Access</li>
+                        <li><i class="fas fa-check"></i> Personal Trainer Support</li>
+                        <li><i class="fas fa-check"></i> Nutrition Guidance</li>
+                        <li><i class="fas fa-check"></i> All Equipment Access</li>
+                        <li><i class="fas fa-check"></i> Priority Booking</li>
+                        <li><i class="fas fa-check"></i> Free Supplements</li>
+                    </ul>
+                    <button class="btn btn-outline choose-plan-btn" data-plan="Premium">Choose Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Our Members Say</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-track">
+                    <div class="testimonial-card active">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="testimonial-text">"Best gym in Addis! Amazing trainers who really care about your progress. The equipment is top-notch and the atmosphere is incredibly motivating."</p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div class="author-info">
+                                <h4>Abebe Kebede</h4>
+                                <span>Member since 2024</span>
+                            </div>
+                        </div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="testimonial-text">"Premium equipment and great environment. Coach Selam helped me lose 15kg in 4 months. Highly recommend Sami Gym to anyone serious about fitness!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div class="author-info">
+                                <h4>Meron Tadesse</h4>
+                                <span>Member since 2023</span>
+                            </div>
+                        </div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="testimonial-text">"The trainers are professional and knowledgeable. Coach Dawit's strength program transformed my physique. This is the best investment I've made in myself."</p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div class="author-info">
+                                <h4>Daniel Hailu</h4>
+                                <span>Member since 2025</span>
+                            </div>
+                        </div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn" id="prevBtn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="slider-dots" id="sliderDots"></div>
+                    <button class="slider-btn next-btn" id="nextBtn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Ready to start your fitness journey? Contact us today!</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Phone</h3>
+                        <p>0925063554</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>azaheltradingplc@gmail.com</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Location</h3>
+                        <p>Addis Ababa, Ethiopia</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>Opening Hours</h3>
+                        <p>Mon - Fri: 5:00 AM - 10:00 PM</p>
+                        <p>Sat - Sun: 6:00 AM - 9:00 PM</p>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    <div class="form-success" id="formSuccess">
+                        <i class="fas fa-check-circle"></i>
+                        <p>Thank you! Your message has been sent successfully.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-dumbbell"></i>
+                        <span>SAMI GYM</span>
+                    </div>
+                    <p>Transform your body, build your strength. Join Addis Ababa's premier fitness center today.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#equipment">Equipment</a></li>
+                        <li><a href="#trainers">Trainers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#pricing">Membership Plans</a></li>
+                        <li><a href="#trainers">Personal Training</a></li>
+                        <li><a href="#equipment">Group Classes</a></li>
+                        <li><a href="#contact">Nutrition Guidance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-phone"></i> 0925063554</li>
+                        <li><i class="fas fa-envelope"></i> azaheltradingplc@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Addis Ababa, Ethiopia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sami Gym. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Pricing Modal -->
+    <div class="modal" id="pricingModal">
+        <div class="modal-content">
+            <span class="modal-close" id="modalClose">&times;</span>
+            <div class="modal-header">
+                <i class="fas fa-check-circle"></i>
+                <h2>Join <span id="selectedPlan"></span> Plan</h2>
+            </div>
+            <div class="modal-body">
+                <p>Ready to transform your fitness journey with our <span id="selectedPlanText"></span> plan?</p>
+                <div class="modal-info">
+                    <p><i class="fas fa-phone"></i> Call us: <strong>0925063554</strong></p>
+                    <p><i class="fas fa-envelope"></i> Email: <strong>azaheltradingplc@gmail.com</strong></p>
+                </div>
+                <p class="modal-note">Visit our gym or contact us to complete your registration and start your transformation today!</p>
+            </div>
+            <div class="modal-footer">
+                <a href="tel:0925063554" class="btn btn-primary">
+                    <i class="fas fa-phone"></i> Call Now
+                </a>
+                <a href="#contact" class="btn btn-secondary" id="modalContactBtn">
+                    <i class="fas fa-envelope"></i> Send Message
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
